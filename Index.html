@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Laugh 4 a Cause | Oct 24, 2026 • 6PM</title>
+  <meta name="description" content="Laugh 4 a Cause — Adult-only stand-up comedy fundraiser benefiting the Center for Non-Profit Excellence. Oct 24, 2026 at 6PM. Raffle prizes + Globe Bar Cart. Photo Booth + Meet & Greet." />
+  <meta name="theme-color" content="#0b0f14"/>
+
+  <meta property="og:title" content="Laugh 4 a Cause | Oct 24, 2026 • 6PM" />
+  <meta property="og:description" content="Adult-only comedy fundraiser benefiting CNPE. Raffle prizes + Globe Bar Cart. Photo Booth + Meet & Greet after the show." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --panel:#101826;
+      --text:#e8eefc;
+      --muted:#a7b2cc;
+      --teal:#20e3d2;
+      --green:#77ff3a;
+      --pink:#ff4fd8;
+      --border: rgba(255,255,255,.10);
+      --shadow: 0 12px 40px rgba(0,0,0,.45);
+      --radius: 18px;
+      --max: 1100px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{ box-sizing: border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: var(--font);
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(32,227,210,.18), transparent 60%),
+        radial-gradient(700px 450px at 85% 20%, rgba(255,79,216,.14), transparent 60%),
+        radial-gradient(600px 400px at 60% 95%, rgba(119,255,58,.12), transparent 60%),
+        var(--bg);
+      line-height: 1.5;
+    }
+    a{ color: inherit; text-decoration: none; }
+    .wrap{ width:min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+
+    header{
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(11,15,20,.65);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding: 14px 0;
+      gap: 14px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 10px;
+      font-weight: 780;
+      letter-spacing:.4px;
+    }
+    .logo{
+      width: 36px; height: 36px;
+      border-radius: 12px;
+      background:
+        radial-gradient(12px 12px at 30% 30%, rgba(255,255,255,.28), transparent 60%),
+        linear-gradient(135deg, rgba(32,227,210,1), rgba(255,79,216,1));
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+      border: 1px solid rgba(255,255,255,.15);
+    }
+    .navlinks{
+      display:flex;
+      align-items:center;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .navlinks a{
+      padding: 8px 10px;
+      border-radius: 12px;
+      transition: .2s ease;
+    }
+    .navlinks a:hover{ color: var(--text); background: rgba(255,255,255,.06); }
+    .ctaRow{ display:flex; gap: 10px; align-items:center; }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+      box-shadow: 0 6px 20px rgba(0,0,0,.25);
+      transition: transform .12s ease, background .2s ease, border-color .2s ease;
+      font-weight: 650;
+      font-size: 14px;
+      cursor: pointer;
+      user-select:none;
+    }
+    .btn:hover{ transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.18); }
+    .btnPrimary{
+      border-color: rgba(32,227,210,.45);
+      background: linear-gradient(135deg, rgba(32,227,210,.22), rgba(255,79,216,.15));
+    }
+    .btnPrimary:hover{
+      border-color: rgba(32,227,210,.65);
+      background: linear-gradient(135deg, rgba(32,227,210,.28), rgba(255,79,216,.20));
+    }
+
+    .hero{ padding: 54px 0 26px; }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .chip{
+      display:inline-flex;
+      gap: 10px;
+      align-items:center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 13px;
+      width: fit-content;
+    }
+    .dot{
+      width:10px; height:10px; border-radius: 999px;
+      background: var(--green);
+      box-shadow: 0 0 16px rgba(119,255,58,.45);
+    }
+    h1{
+      margin: 12px 0 8px;
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.6px;
+    }
+    .sub{
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 62ch;
+      margin: 0 0 18px;
+    }
+    .heroBtns{ display:flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+
+    .stats{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .stat{
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+    .stat b{ font-size: 18px; display:block; }
+    .stat span{ color: var(--muted); font-size: 12px; }
+
+    .card{
+      border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .card h3{ margin: 0 0 8px; }
+    .card p{ margin: 0; color: var(--muted); }
+
+    .heroSide{ display:flex; flex-direction: column; gap: 12px; }
+
+    .poster{
+      position: relative;
+      overflow: hidden;
+      min-height: 300px;
+    }
+    .poster::before{
+      content:"";
+      position:absolute; inset:-80px;
+      background:
+        radial-gradient(220px 220px at 25% 30%, rgba(32,227,210,.35), transparent 60%),
+        radial-gradient(280px 260px at 80% 20%, rgba(255,79,216,.28), transparent 60%),
+        radial-gradient(260px 220px at 55% 85%, rgba(119,255,58,.20), transparent 60%);
+      filter: blur(6px);
+    }
+    .posterInner{
+      position:relative;
+      border: 1px dashed rgba(255,255,255,.18);
+      border-radius: 14px;
+      padding: 16px;
+      background: rgba(0,0,0,.18);
+      height: 100%;
+      display:flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .posterTitle{ font-weight: 820; font-size: 18px; letter-spacing:.2px; }
+    .posterLine{
+      display:flex;
+      gap: 10px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .badge{
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      width: fit-content;
+    }
+    .badge strong{ color: var(--green); }
+
+    section{ padding: 26px 0; }
+    .sectionTitle{
+      display:flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .sectionTitle h2{
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: -0.3px;
+    }
+    .sectionTitle p{
+      margin: 0;
+      color: var(--muted);
+      max-width: 68ch;
+      font-size: 14px;
+    }
+
+    .grid3{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .grid2{ display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    .icon{
+      width: 38px; height: 38px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      display:grid;
+      place-items:center;
+      margin-bottom: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,.25);
+      font-weight: 900;
+      color: var(--teal);
+    }
+
+    form{ display:grid; gap: 10px; }
+    label{ font-size: 13px; color: var(--muted); }
+    input, textarea, select{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.25);
+      color: var(--text);
+      outline: none;
+    }
+    textarea{ min-height: 120px; resize: vertical; }
+    .formRow{ display:grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+    .note{ font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+    footer{
+      padding: 26px 0 40px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footerGrid{
+      display:flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .smallLinks{ display:flex; gap: 14px; flex-wrap: wrap; }
+    .smallLinks a{ opacity:.9; }
+    .smallLinks a:hover{ color: var(--text); }
+
+    .callout{
+      border: 1px solid rgba(119,255,58,.25);
+      background: rgba(119,255,58,.06);
+      padding: 12px 14px;
+      border-radius: 16px;
+      color: var(--text);
+    }
+    .callout b{ color: var(--green); }
+
+    @media (max-width: 920px){
+      .heroGrid{ grid-template-columns: 1fr; }
+      .stats{ grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 720px){
+      .navlinks{ display:none; }
+      .grid3{ grid-template-columns: 1fr; }
+      .grid2{ grid-template-columns: 1fr; }
+      .formRow{ grid-template-columns: 1fr; }
+      .stats{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Laugh 4 a Cause home">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Laugh 4 a Cause</span>
+      </a>
+
+      <nav class="navlinks" aria-label="Site navigation">
+        <a href="#cnpe">CNPE</a>
+        <a href="#auditions">Auditions</a>
+        <a href="#event">Event</a>
+        <a href="#raffle">Raffle</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="ctaRow">
+        <a class="btn" href="#auditions">Submit Audition</a>
+        <a class="btn btnPrimary" href="#tickets">Get Tickets</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <div class="wrap hero">
+      <div class="heroGrid">
+        <div>
+          <div class="chip"><span class="dot"></span> Adult-Only • Oct 24, 2026 • 6:00 PM • Audience Participation Encouraged</div>
+          <h1>Bring the laughs.<br/>Fund real impact.</h1>
+          <p class="sub">
+            <b>Laugh 4 a Cause</b> is an <b>adult-only</b> stand-up comedy fundraiser benefiting the
+            <b>Center for Non-Profit Excellence (CNPE)</b>. Expect big laughs, interactive crowd moments,
+            and a night that helps bring CNPE’s first client projects to life.
+          </p>
+
+          <div class="callout" style="margin: 10px 0 6px;">
+            <b>All proceeds</b> support CNPE and help fund the organization’s first clients ready to bring their work to fruition.
+          </div>
+
+          <div class="heroBtns">
+            <a class="btn btnPrimary" href="#tickets">🎟️ Tickets & Info</a>
+            <a class="btn" href="#raffle">🎁 Raffle Prizes</a>
+            <a class="btn" href="#auditions">🎤 Auditions</a>
+            <a class="btn" href="#contact">🤝 Sponsor / Volunteer</a>
+          </div>
+
+          <div class="stats" aria-label="Key highlights">
+            <div class="stat"><b>Oct 24, 2026</b><span>Saturday • Start time 6:00 PM</span></div>
+            <div class="stat"><b>Adult Only</b><span>18+/21+ (set your rule)</span></div>
+            <div class="stat"><b>Raffle + Prizes</b><span>Including a Globe Bar Cart</span></div>
+          </div>
+        </div>
+
+        <div class="heroSide">
+          <div class="card poster" aria-label="Event details preview">
+            <div class="posterInner">
+              <div>
+                <div class="badge">Benefiting: <strong>Center for Non-Profit Excellence</strong></div>
+                <div class="posterTitle" style="margin-top:10px;">Event Night Details</div>
+                <div class="posterLine">📅 <span><b>Date:</b> October 24, 2026</span></div>
+                <div class="posterLine">🕕 <span><b>Time:</b> 6:00 PM</span></div>
+                <div class="posterLine">📍 <span><b>Venue:</b> (Add your venue name + address)</span></div>
+              </div>
+              <div class="posterLine" style="justify-content:space-between;">
+                <span class="badge">🎤 <strong>Audience participation</strong></span>
+                <span class="badge">📸 <strong>Photo Booth</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 6px;">After the Show</h3>
+            <p>Stick around for a <b>Meet &amp; Greet</b> with the performers — plus photos, laughs, and raffle winners.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CNPE -->
+    <section id="cnpe">
+      <div class="wrap">
+        <div class="sectionTitle">
+          <h2>About CNPE</h2>
+          <p>Where the money goes — and why this night matters.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <div class="icon">🏛️</div>
+            <h3 style="margin:0 0 8px;">Center for Non-Profit Excellence</h3>
+            <p>
+              CNPE exists to help nonprofits become stronger, more sustainable, and more effective.
+              This includes guidance, professional development, and support that helps organizations move from “great idea”
+              to “real impact in the community.”
+            </p>
+            <p style="margin-top:10px; color: var(--muted);">
+              Your ticket and raffle entries directly support CNPE and the first client projects ready to bring their plans to fruition.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🎯</div>
+            <h3 style="margin:0 0 8px;">What Your Support Funds</h3>
+            <ul style="margin:0; padding-left:18px; color:var(--muted);">
+              <li>Startup support for CNPE’s first client-ready initiatives</li>
+              <li>Tools and resources needed to launch programs and services</li>
+              <li>Community-based collaboration and nonprofit capacity-building efforts</li>
+              <li>Events that grow awareness and long-term sustainability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUDITIONS -->
+    <section id="auditions">
+      <div class="wrap">
+        <div class="sectionTitle">
+          <h2>Comedian Auditions</h2>
+          <p>Want to perform? Send your best recorded set + your contact info.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 style="margin:0 0 8px;">How to Audition</h3>
+            <p style="margin:0 0 10px;">
+              Email your recorded material and include your details so we can contact you.
+            </p>
+
+            <ul style="margin:0; padding-left: 18px; color: var(--muted);">
+              <li>Send a video or audio clip (link or attachment)</li>
+              <li>Include: <b>Name</b>, <b>Phone</b>, <b>Address</b></li>
+              <li>Subject line suggestion: <b>Laugh 4 a Cause Audition – [Your Name]</b></li>
+            </ul>
+
+            <div style="margin-top: 14px; display:flex; gap: 10px; flex-wrap: wrap;">
+              <a class="btn btnPrimary" href="mailto:laugh4acause@yahoo.com?subject=Laugh%204%20a%20Cause%20Audition%20-%20YOUR%20NAME&body=Name:%0D%0APhone:%0D%0AAddress:%0D%0ALink%20to%20audition%20video/audio:%0D%0A%0D%0AAnything%20else%20you%20want%20us%20to%20know:%0D%0A">
+                Email Audition
+              </a>
+              <button class="btn" type="button" onclick="copyEmail()">Copy Email</button>
+            </div>
+
+            <p class="note">
+              Tip: If your video is large, upload it to Google Drive/Dropbox and paste the link in the email.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Audition Submission Form</h3>
+            <p style="margin:0 0 10px; color: var(--muted);">
+              This form creates an email to send to us (no account needed).
+            </p>
+
+            <form id="auditionForm">
+              <div class="formRow">
+                <div>
+                  <label for="aName">Name</label>
+                  <input id="aName" name="aName" placeholder="Your full name" required />
+                </div>
+                <div>
+                  <label for="aPhone">Phone</label>
+                  <input id="aPhone" name="aPhone" placeholder="(555) 555-5555" required />
+                </div>
+              </div>
+
+              <div class="formRow">
+                <div>
+                  <label for="aAddress">Address</label>
+                  <input id="aAddress" name="aAddress" placeholder="Street, City, State" required />
+                </div>
+                <div>
+                  <label for="aLink">Audition Link (optional)</label>
+                  <input id="aLink" name="aLink" placeholder="YouTube / Drive / Dropbox link" />
+                </div>
+              </div>
+
+              <div>
+                <label for="aNotes">Notes (optional)</label>
+                <textarea id="aNotes" name="aNotes" placeholder="Anything we should know?"></textarea>
+              </div>
+
+              <button class="btn btnPrimary" type="submit">Create Email to Submit</button>
+              <p class="note">Submitting opens your email app with everything filled in.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENT -->
+    <section id="event">
+      <div class="wrap">
+        <div class="sectionTitle">
+          <h2>Event Experience</h2>
+          <p>Adult-only comedy • interactive crowd moments • photo booth • meet & greet after the show.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <div class="icon">🔞</div>
+            <h3 style="margin:0 0 6px;">Adult Only</h3>
+            <p>Adults only event. Expect mature humor and a lively crowd.</p>
+            <p class="note">You can set the exact rule as 18+ or 21+ based on venue policy.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🎭</div>
+            <h3 style="margin:0 0 6px;">Audience Participation</h3>
+            <p>Participation is encouraged — bring your energy, your reactions, and your boldest laugh.</p>
+          </div>
+
+          <div class="card" id="tickets">
+            <div class="icon">🎟️</div>
+            <h3 style="margin:0 0 6px;">Tickets</h3>
+            <p>Add your ticket link here (Eventbrite, etc.) as soon as it’s ready.</p>
+            <div style="margin-top: 12px;">
+              <a class="btn" href="#contact">Add ticket link</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid2" style="margin-top:12px;">
+          <div class="card">
+            <div class="icon">📸</div>
+            <h3 style="margin:0 0 6px;">Photo Booth</h3>
+            <p>Grab your crew, take pics, and leave with memories (and maybe a trophy-level selfie).</p>
+          </div>
+          <div class="card">
+            <div class="icon">🤝</div>
+            <h3 style="margin:0 0 6px;">Meet &amp; Greet</h3>
+            <p>After the show, hang out with the performers, grab photos, and celebrate the winners.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RAFFLE -->
+    <section id="raffle">
+      <div class="wrap">
+        <div class="sectionTitle">
+          <h2>Raffle & Prizes</h2>
+          <p>Win prizes during the event — and every entry supports CNPE.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <div class="icon">🌍</div>
+            <h3 style="margin:0 0 8px;">Grand Prize: Globe Bar Cart</h3>
+            <p>
+              A <b>very nice Globe Bar Cart</b> will be available as a top winnable prize during the event.
+              (Yes… the kind that makes your living room feel expensive.)
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🎁</div>
+            <h3 style="margin:0 0 8px;">Raffle Items</h3>
+            <p style="margin:0 0 10px;">
+              Additional raffle items will be available throughout the night (more details announced soon).
+            </p>
+            <ul style="margin:0; padding-left:18px; color:var(--muted);">
+              <li>Local gift baskets</li>
+              <li>Experience-style prizes (dinner, activity passes, etc.)</li>
+              <li>Sponsored items from local businesses</li>
+              <li>Surprise “crowd favorite” giveaways</li>
+            </ul>
+            <p class="note">Want to donate a prize? Contact us below.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="sectionTitle">
+          <h2>FAQ</h2>
+          <p>Quick answers for attendees, sponsors, and comedians.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 style="margin:0 0 8px;">When is the event?</h3>
+            <p><b>October 24, 2026 at 6:00 PM.</b> Venue details will be posted as soon as confirmed.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Is this event adult-only?</h3>
+            <p>Yes. Adult-only show with mature comedy and a high-energy crowd.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">How do raffle entries work?</h3>
+            <p>Raffle tickets will be available during the event. Winners announced that night.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Where do proceeds go?</h3>
+            <p>All proceeds help fund CNPE and support their first client-ready initiatives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="sectionTitle">
+          <h2>Contact</h2>
+          <p>Tickets, sponsors, volunteers, raffle donations, press — reach out.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Send a Message</h3>
+            <form id="contactForm">
+              <div class="formRow">
+                <div>
+                  <label for="cName">Name</label>
+                  <input id="cName" required placeholder="Your name"/>
+                </div>
+                <div>
+                  <label for="cEmail">Email</label>
+                  <input id="cEmail" type="email" required placeholder="you@example.com"/>
+                </div>
+              </div>
+
+              <div class="formRow">
+                <div>
+                  <label for="cTopic">Topic</label>
+                  <select id="cTopic" required>
+                    <option value="General Question">General Question</option>
+                    <option value="Tickets">Tickets</option>
+                    <option value="Auditions">Auditions</option>
+                    <option value="Sponsorship">Sponsorship</option>
+                    <option value="Volunteer">Volunteer</option>
+                    <option value="Raffle Donation">Raffle Donation</option>
+                    <option value="Press">Press</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="cPhone">Phone (optional)</label>
+                  <input id="cPhone" placeholder="(555) 555-5555"/>
+                </div>
+              </div>
+
+              <div>
+                <label for="cMsg">Message</label>
+                <textarea id="cMsg" required placeholder="How can we help?"></textarea>
+              </div>
+
+              <button class="btn btnPrimary" type="submit">Send Email</button>
+              <p class="note">This opens your email app addressed to laugh4acause@yahoo.com.</p>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Direct Email</h3>
+            <p style="color: var(--muted); margin:0 0 12px;">
+              Prefer email? Reach us anytime:
+            </p>
+            <div style="display:flex; gap: 10px; flex-wrap: wrap;">
+              <a class="btn btnPrimary" href="mailto:laugh4acause@yahoo.com">laugh4acause@yahoo.com</a>
+              <button class="btn" type="button" onclick="copyEmail()">Copy Email</button>
+            </div>
+
+            <div class="card" style="margin-top:12px; padding:12px; background: rgba(255,255,255,.04);">
+              <b>Quick Admin Checklist:</b>
+              <div style="color:var(--muted); margin-top:6px;">
+                Add ticket link • confirm venue • list raffle sponsors • post comedian lineup • add social handles
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap footerGrid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <span class="logo" aria-hidden="true" style="width:28px;height:28px;border-radius:10px;"></span>
+            <b style="color:var(--text);">Laugh 4 a Cause</b>
+          </div>
+          <div style="margin-top:6px;">
+            Adult-only comedy fundraiser • October 24, 2026 • 6:00 PM • Benefiting CNPE
+          </div>
+        </div>
+
+        <div class="smallLinks">
+          <a href="#cnpe">CNPE</a>
+          <a href="#auditions">Auditions</a>
+          <a href="#event">Event</a>
+          <a href="#raffle">Raffle</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const EMAIL = "laugh4acause@yahoo.com";
+
+    function copyEmail(){
+      navigator.clipboard.writeText(EMAIL).then(() => {
+        alert("Email copied: " + EMAIL);
+      }).catch(() => {
+        prompt("Copy this email:", EMAIL);
+      });
+    }
+
+    // Audition form -> mailto
+    document.getElementById("auditionForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("aName").value.trim();
+      const phone = document.getElementById("aPhone").value.trim();
+      const address = document.getElementById("aAddress").value.trim();
+      const link = document.getElementById("aLink").value.trim();
+      const notes = document.getElementById("aNotes").value.trim();
+
+      const subject = `Laugh 4 a Cause Audition - ${name}`;
+      const body =
+`Name: ${name}
+Phone: ${phone}
+Address: ${address}
+Audition link: ${link || "N/A"}
+
+Notes:
+${notes || "N/A"}`;
+
+      const mailto = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailto;
+    });
+
+    // Contact form -> mailto
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("cName").value.trim();
+      const email = document.getElementById("cEmail").value.trim();
+      const topic = document.getElementById("cTopic").value;
+      const phone = document.getElementById("cPhone").value.trim();
+      const msg = document.getElementById("cMsg").value.trim();
+
+      const subject = `Laugh 4 a Cause - ${topic} - ${name}`;
+      const body =
+`Name: ${name}
+Email: ${email}
+Phone: ${phone || "N/A"}
+Topic: ${topic}
+
+Message:
+${msg}`;
+
+      const mailto = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailto;
+    });
+  </script>
+</body>
+</html>
